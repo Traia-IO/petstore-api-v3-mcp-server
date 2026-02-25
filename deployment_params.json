@@ -1,0 +1,43 @@
+{
+  "github_url": "https://github.com/Traia-IO/petstore-api-v3-mcp-server",
+  "mcp_server": {
+    "name": "petstore-api-v3-mcp",
+    "description": "Swagger petstore - a sample api that uses a petstore as an example to demonstrate features in the openapi specification",
+    "server_type": "streamable-http",
+    "requires_api_key": false,
+    "capabilities": [
+      "uploads_an_image",
+      "add_a_new_pet_to_the_store",
+      "update_an_existing_pet",
+      "finds_pets_by_status",
+      "finds_pets_by_tags",
+      "find_pet_by_id",
+      "updates_a_pet_in_the_store_with_form_data",
+      "deletes_a_pet",
+      "returns_pet_inventories_by_status",
+      "place_an_order_for_a_pet",
+      "find_purchase_order_by_id",
+      "delete_purchase_order_by_id",
+      "creates_list_of_users_with_given_input_array",
+      "get_user_by_user_name",
+      "updated_user",
+      "delete_user",
+      "logs_user_into_the_system",
+      "logs_out_current_logged_in_user_session",
+      "creates_list_of_users_with_given_input_array_dhd2",
+      "create_user"
+    ],
+    "payment_protocol": "402",
+    "dual_mode": true,
+    "dual_mode_description": "Supports both authenticated (free with API key) and payment (402 protocol) modes"
+  },
+  "deployment_method": "cloud_run",
+  "gcp_project_id": "traia-mcp-servers",
+  "gcp_region": "us-central1",
+  "tags": [
+    "petstore api v3",
+    "api",
+    "mcp"
+  ],
+  "ref": "main"
+}
